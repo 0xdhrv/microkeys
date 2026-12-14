@@ -81,8 +81,8 @@ export function Home() {
       <footer className="footer">
         <span>
           Made by{" "}
-          <a href="https://dhrv.pw" className="footer-strong">
-            dhrv
+          <a href="https://dhrv.pw/" rel="author" className="footer-strong">
+            Dhruv Suthar
           </a>{" "}
           · <a href="https://x.com/0xdhrv">@0xdhrv</a>
         </span>
